@@ -135,7 +135,7 @@ body{padding-bottom:78px}
 .logo-display{position:relative;display:block}
 .contact-logo-wrap{display:inline-block;margin-top:32px}
 .contact-logo-wrap .contact-logo{margin-top:0}
-.santa-hat{position:absolute;left:55.5%;top:.5%;width:20%;height:auto;transform:rotate(-13deg);filter:drop-shadow(0 3px 5px rgba(6,30,20,.35));pointer-events:none;z-index:3}
+
 /* --- ROUND 2 responsive --- */
 @media (max-width:1070px){.finder-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:780px){
